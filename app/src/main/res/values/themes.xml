@@ -1,0 +1,25 @@
+<resources>
+
+    <style name="Theme.LakbayPilipinas" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#546B41</item>
+        <item name="colorPrimaryVariant">#3F5231</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#99AD7A</item>
+        <item name="colorOnSecondary">#000000</item>
+
+        <item name="android:windowBackground">#FFF8EC</item>
+
+        <item name="android:statusBarColor">#3F5231</item>
+
+        <item name="colorAccent">#DCCCAC</item>
+
+    </style>
+
+    <style name="PrefButtonStyle">
+        <item name="android:backgroundTint">#99AD7A</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+</resources>

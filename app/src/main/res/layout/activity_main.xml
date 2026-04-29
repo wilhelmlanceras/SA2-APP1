@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8EC"
+    android:fitsSystemWindows="true"
+    android:paddingTop="?attr/actionBarSize">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lakbay Pilipinas"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#546B41"
+            android:layout_gravity="center_horizontal" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Choose your travel preferences"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"
+            android:layout_gravity="center_horizontal"
+            android:textColor="#546B41"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:layout_marginTop="24dp"
+            android:useDefaultMargins="true">
+
+            <Button
+                android:id="@+id/btnBeach"
+                style="@style/PrefButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_columnWeight="1"
+                android:text="Beach"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"/>
+
+            <Button
+                android:id="@+id/btnFood"
+                style="@style/PrefButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_columnWeight="1"
+                android:text="Food"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"/>
+
+            <Button
+                android:id="@+id/btnBudget"
+                style="@style/PrefButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_columnWeight="1"
+                android:text="Budget"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"/>
+
+            <Button
+                android:id="@+id/btnHistory"
+                style="@style/PrefButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_columnWeight="1"
+                android:text="History"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"/>
+
+            <Button
+                android:id="@+id/btnLuxury"
+                style="@style/PrefButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_columnWeight="1"
+                android:text="Luxury"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"/>
+
+            <Button
+                android:id="@+id/btnRelax"
+                style="@style/PrefButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_columnWeight="1"
+                android:text="Relax"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"/>
+
+            <Button
+                android:id="@+id/btnCold"
+                style="@style/PrefButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_columnWeight="1"
+                android:text="Cold"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"/>
+
+            <Button
+                android:id="@+id/btnAdventure"
+                style="@style/PrefButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_columnWeight="1"
+                android:text="Adventure"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"/>
+
+            <Button
+                android:id="@+id/btnNightlife"
+                style="@style/PrefButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_columnWeight="1"
+                android:text="Nightlife"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"/>
+
+        </GridLayout>
+
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate Destination"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#546B41"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reset"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#99AD7A"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+</ScrollView>
